@@ -37,8 +37,8 @@ export const createBraveProvider = (options: BraveOptions = {}): WebSearchDefini
   id: "brave",
   name: "Brave Search",
   execute: ({ query }) => Effect.gen(function* () {
-    const key = (options.apiKey ?? (() => process.env["BRAVE_SEARCH_API_KEY"]))()
-    if (!key) return yield* Effect.fail(new Error("BRAVE_SEARCH_API_KEY is not set"))
+    const key = (options.apiKey ?? (() => process.env["BRAVE_API_KEY"]))()
+    if (!key) return yield* Effect.fail(new Error("BRAVE_API_KEY is not set"))
 
     const url = new URL(options.endpoint ?? endpoint)
     url.searchParams.set("q", query)

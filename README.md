@@ -8,7 +8,7 @@ This project is part of [alexandru/agents-config](https://github.com/alexandru/a
 
 ## Configuration
 
-Set `BRAVE_SEARCH_API_KEY` in the OpenCode process environment. Add the package to `opencode.jsonc`:
+Set `BRAVE_API_KEY` in the OpenCode process environment. Add the package to `opencode.jsonc`:
 
 ```jsonc
 {
